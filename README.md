@@ -8,6 +8,6 @@ Full-stack internship project for Chulalongkorn University’s Department of Geo
 - Implemented the Laravel API and MySQL booking rules, including two-stage approval and conflict checks.
 - Added automated tests for approval transitions and overlapping bookings.
 
-<img src="images/geolabcu-demo.png" width="680" alt="GeoLabCU workflow mockup showing a fictional lab reservation awaiting room staff approval.">
+[Try the interactive GeoLabCU demo](https://sirisuw.github.io/sirisuw/). Browse rooms, check the calendar, and submit a simulated reservation in Thai or English. The demo uses fictional data.
 
-*Booking and approval demo with fictional rooms and schedules.*
+[<img src="images/geolabcu-demo.png" width="680" alt="GeoLabCU demo homepage showing the bilingual booking interface and fictional lab rooms.">](https://sirisuw.github.io/sirisuw/)
