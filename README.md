@@ -9,5 +9,3 @@ Full-stack internship project for Chulalongkorn University’s Department of Geo
 - Added automated tests for approval transitions and overlapping bookings.
 
 [Try the interactive GeoLabCU demo](https://sirisuw.github.io/sirisuw/). Browse rooms, check the calendar, and submit a simulated reservation in Thai or English. The demo uses fictional data.
-
-[<img src="images/geolabcu-demo.png" width="680" alt="GeoLabCU demo homepage showing the bilingual booking interface and fictional lab rooms.">](https://sirisuw.github.io/sirisuw/)
