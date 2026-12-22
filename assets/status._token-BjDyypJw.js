@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/status._token-B4NCvK7M.js","assets/createLucideIcon-DxezZrQ2.js","assets/api-CIQk13Er.js","assets/QueryClientProvider-Ds287wPm.js","assets/circle-check-BDrg9Aeq.js","assets/clock-XQ5dZIVe.js"])))=>i.map(i=>d[i]);
+import{n as e,r as t,t as n}from"./preload-helper-BoghpuUr.js";var r=t(`/status/$token`)({component:e(()=>n(()=>import(`./status._token-B4NCvK7M.js`),__vite__mapDeps([0,1,2,3,4,5])),`component`)});export{r as t};

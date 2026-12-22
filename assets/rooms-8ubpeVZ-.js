@@ -1,0 +1,1 @@
+function e(e){let t=e.match(/\d/);return t?parseInt(t[0],10):null}function t(t){return e(t)!==null}export{t as n,e as t};
