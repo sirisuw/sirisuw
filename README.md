@@ -1,11 +1,8 @@
-# Siri
+# Hi, I’m Siri
 
-## GeoLabCU
+I use SQL, Python, and Power BI to check how numbers were calculated, build dashboards, and explain what the results mean. I’m interested in BI and data analyst roles.
 
-Full-stack internship project for Chulalongkorn University’s Department of Geology. GeoLabCU manages lab-room requests from submission through advisor and room staff approval.
+## Selected work
 
-- Built a bilingual React interface for room reservations.
-- Implemented the Laravel API and MySQL booking rules, including two-stage approval and conflict checks.
-- Added automated tests for approval transitions and overlapping bookings.
-
-[Try the interactive GeoLabCU demo](https://sirisuw.github.io/sirisuw/). Browse rooms, check the calendar, and submit a simulated reservation in Thai or English. The demo uses fictional data.
+- **Fintech Analytics.** Three case studies on fraud review, credit risk, and payments reconciliation. [Live demo](https://sirisuw.github.io/fintech-analytics-portfolio/)
+- **GeoLabCU.** A bilingual lab booking system developed during my internship with Chulalongkorn University’s Department of Geology. [Live demo with fictional data](https://sirisuw.github.io/sirisuw/)
