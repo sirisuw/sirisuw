@@ -1,12 +1,12 @@
-# Siri
+# Hey, I’m Siri 👋
 
-I build dashboards and test the numbers behind them. My projects cover payment reconciliations, bicycle traffic, image classification, and the occasional full-stack app.
+I like a good data question. What makes a payment fall out of balance? When does a Seattle bike trail get busy? I build dashboards, run experiments, and write up what I find.
 
-University of Washington Bothell · B.S. in Data Visualization, minor in Data Analytics · Expected December 2027
+🎓 University of Washington Bothell · B.S. in Data Visualization, minor in Data Analytics · Expected December 2027
 
 [Fintech portfolio](https://sirisuw.github.io/fintech-analytics-portfolio/) · [Bike dashboard](https://github.com/sirisuw/burke-gilman-bike-dashboard#readme) · [Chest X-ray project](https://github.com/sirisuw/cxr-pneumonia-classification)
 
-## Selected work
+## 🔎 Projects I’ve built
 
 ### Fintech Analytics Portfolio
 
@@ -32,7 +32,7 @@ University of Washington Bothell · B.S. in Data Visualization, minor in Data An
 
 [Live demo with fictional data](https://sirisuw.github.io/sirisuw/)
 
-## Skills and tools
+## 🛠️ Tools I reach for
 
 - **Programming and data analysis** · Python (pandas, NumPy), R (tidyverse, ggplot2, igraph), Java
 - **Databases and querying** · SQL, SQLite, MySQL
@@ -42,8 +42,8 @@ University of Washington Bothell · B.S. in Data Visualization, minor in Data An
 - **Computer vision** · Image classification and model comparison (MobileNetV3, EfficientNetV2, YOLO)
 - **Local LLM evaluation** · Llama via Ollama, zero-shot classification, naive Bayes baselines, and held-out evaluation with accuracy and macro F1
 
-## About me
+## 🌱 What I’m exploring
 
 I’m drawn to analytics and full-stack work where I get to trace a number back to its source and build something people can use.
 
-**Currently learning** · SQL data modeling, business reporting, and dashboard design in Power BI and Tableau. I’m also practicing SQL query benchmarking with reproducible test data.
+Right now I’m practicing SQL data modeling, business reporting, and dashboard design in Power BI and Tableau. I’m also learning how to benchmark SQL queries with reproducible test data.
