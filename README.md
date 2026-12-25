@@ -6,10 +6,6 @@ University of Washington Bothell · B.S. in Data Visualization, minor in Data An
 
 [Fintech portfolio](https://sirisuw.github.io/fintech-analytics-portfolio/) · [Bike dashboard](https://github.com/sirisuw/burke-gilman-bike-dashboard#readme) · [Chest X-ray project](https://github.com/sirisuw/cxr-pneumonia-classification)
 
-[![Power BI dashboard showing Burke-Gilman Trail bicycle passes by hour, day, and weather](https://raw.githubusercontent.com/sirisuw/burke-gilman-bike-dashboard/main/images/bike-counts-preview.png)](https://github.com/sirisuw/burke-gilman-bike-dashboard#readme)
-
-*When is Seattle’s Burke-Gilman Trail busiest?*
-
 ## Selected work
 
 ### Fintech Analytics Portfolio
